@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notes on vocabulary investing in biotech — Adi</title>
+  <meta name="description" content="Backing categories that don't have a name yet." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fafaf7'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='22' font-weight='500' fill='%232c2c2a'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="page">
+
+    <header class="nav">
+      <a href="../index.html" class="nav__brand">Adi</a>
+      <nav class="nav__links">
+        <a href="../index.html">home</a><span class="nav__sep">·</span>
+        <a href="../resume.html">resume</a><span class="nav__sep">·</span>
+        <a href="../writing.html" aria-current="page">writing</a><span class="nav__sep">·</span>
+        <a href="../misc.html">misc</a>
+      </nav>
+    </header>
+
+    <article>
+      <p class="article-meta">APR 12, 2026 · WRITING</p>
+
+      <h1 class="article-title">Migraines are awful</h1>
+      <p class="article-subtitle">Where is the science now, and are we close to a cure?</p>
+
+      <div class="article-body">
+        <h2>How big of a problem is this really?</h2>
+
+        <p>
+          Migraine affects roughly 1.16 billion people globally and is the third most disabling neurological condition on the planet, 
+          costing the US economy about $22 billion a year ($11B medical + $11B lost productivity, or ~$10,287 per patient annually).¹˒²˒³ 
+          The newest preventive class in anti-CGRP drugs like Aimovig, Emgality, Qulipta, and Nurtec generate ~$6.2B in annual revenue 
+          across seven approved drugs. But here's the catch: real-world data show 35-50% of patients don't get a meaningful response, and 
+          even after cycling through two or three different CGRP antibodies, 29-42% of those initial non-responders still don't respond.⁴˒⁵ 
+          That leaves roughly 1.0-1.8 million US patients who've failed the best modern medicine has to offer, with no validated next-mechanism drug in clinic.
+        </p>
+
+        <h2>So what's actually going wrong, and how do we fix it?</h2>
+
+        <p>
+          During a migraine attack, the trigeminovascular system releases two neuropeptides, CGRP and PACAP, onto cranial blood vessels, and both 
+          converge on opening ATP-sensitive potassium (KATP) channels in vascular smooth muscle, which dilates the vessels and propagates the attack.⁶ 
+          Blocking just CGRP fails half the patients because their attacks fire through PACAP or other parallel signals that hit the same downstream switch. 
+          The data here is unusually clean: when researchers in Copenhagen infused levcromakalim (a drug that opens the vascular Kir6.1/SUR2B subtype 
+          of this channel) into migraine patients, 16 out of 16 developed full migraine attacks, while healthy controls got only mild headache.⁷ Run 
+          the same experiment with NN414 (which opens the pancreatic version of the channel)? Zero migraines.⁸ Knock out the vascular channel in mouse smooth 
+          muscle? The mice are protected.⁹ Pharmacology, genetics, and human provocation all line up — this is the cleanest target validation in migraine pharmacology.
+        </p>
+
+        <h2>Can we actually build a drug for this, and is anyone doing it?</h2>
+
+        <p>
+          As of 2024, yes. A Vanderbilt team published VU0542270, the first selective inhibitor of vascular Kir6.1/SUR2B channels (>300x selective over the 
+          pancreatic version), with four additional backup chemotypes,¹⁰ and atomic-resolution cryo-EM structures of the channel were published in 2022, 
+          making structure-based drug design fully tractable.¹¹ There is zero clinical-stage competition on this target anywhere in the world. The economics work: 
+          positioned for the 1.05M US CGRP-refractory patients at $12,000/year and 20% peak penetration, you get ~$2.5B US peak 
+          revenue / ~$4.5B globally. This is Nurtec-tier in an uncontested market. Capital to reach the Phase 1 levcromakalim provocation proof-of-concept 
+          (the value inflection that doubles asset value) is approximately $60M. And the precedent for this playbook just paid out. Vertex's suzetrigine 
+          (a structurally-enabled Nav1.8 ion channel pain drug) was FDA-approved in January 2025 using essentially the same approach.¹² KATP is roughly where 
+          Nav1.8 was in 2017-2018. The window to build the post-CGRP migraine company is open now.
+        </p>
+
+        <h2>References</h2>
+
+        <p>
+        <ol>
+          <li>GBD 2021 Nervous System Disorders Collaborators. Lancet Neurol 2024</li>
+          <li>Steiner TJ et al. J Headache Pain 2020</li>
+          <li>Vo PT et al. BMC Public Health 2024</li>
+          <li>Vernieri F et al. Neurology 2023</li>
+          <li>Kaltseis K et al. BMC Neurology 2023</li>
+          <li>Al-Karagholi MM. Front Mol Neurosci 2023</li>
+          <li>Al-Karagholi MM et al. Brain 2019</li>
+          <li>Kokoti L et al. Cephalalgia 2024</li>
+          <li>Christensen SL et al. Cephalalgia 2022</li>
+          <li>Li Ket al. Mol Pharmacol 2024.</li>
+          <li>Wang M, Wu JX, Ding D, Chen L. Nat Commun 2022</li>
+          <li>Vertex Pharmaceuticals. Journavx (suzetrigine) FDA approval announcement, January 30, 2025.</li>
+        </ol>
+        </p>
+
+      </div>
+
+      <footer class="article-footer">
+        <a href="../writing.html">← all writing</a>
+        <span>adi · 2026</span>
+      </footer>
+    </article>
+
+  </main>
+</body>
+</html>

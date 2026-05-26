@@ -1,98 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Aditya Jangid</title>
-  <link rel="stylesheet" href="styles.css" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adi</title>
+  <meta name="description" content="Biotech investor at 8VC. Writing, work, and other things." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Adi" />
+  <meta property="og:description" content="Biotech investor at 8VC. Writing, work, and other things." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fafaf7'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='22' font-weight='500' fill='%232c2c2a'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <main class="page">
 
-  <main class="container">
-    <!-- LEFT COLUMN -->
-    <aside class="sidebar">
-      <img
-        src="images/headshot3.png"
-        alt="Profile photo"
-        class="profile-image"
-      />
+    <h1 class="hero__name">Adi.</h1>
+    <p class="hero__tag">san francisco · biology · takes</p>
 
-      <h1 class="name">Aditya Jangid</h1>
+    <div class="hero__bio-row">
+      <img class="hero__photo" src="photo.png" alt="Adi" width="220" height="260" />
+      <p class="hero__bio">
+        Scientist by training, life ontologist by temperament — I like beer, soccer, and science.
+        Creating cell therapies using synthetic biology and gene editing at UCSF. I also have some 
+        takes about biotech, society, and investing, as well as the occasional nonsense. I love my friends. 
+      </p>
+    </div>
 
-      <hr class="divider-line" />
+    <nav class="section-links" aria-label="Site sections">
+      <a href="resume.html">
+        <span>work &amp; education</span>
+        <span>resume &rarr;</span>
+      </a>
+      <a href="writing.html">
+        <span>writing</span>
+        <span>blog &amp; essays &rarr;</span>
+      </a>
+      <a href="misc.html">
+        <span>nonsense</span>
+        <span>random &rarr;</span>
+      </a>
+    </nav>
 
-      <div class="social-links">
-        <a href="https://x.com/Adi_R_Jangid" class="button">Twitter</a>
-        <a href="https://scholar.google.com/citations?user=1EhcrgEAAAAJ&hl=en" class="button">Google Scholar</a>
-        <a href="mailto:adi.jangid@berkeley.edu" class="button">Email</a>
-      </div>
-    </aside>
+    <footer class="footer">
+      <a href="contact.html">contact</a>
+      <a href="https://x.com/Adi_R_Jangid" rel="me">x</a>
+      <a href="https://www.linkedin.com/in/adijangid/" rel="me">linkedin</a>
+    </footer>
 
-    <!-- RIGHT COLUMN -->
-    <section class="content">
-      <section>
-        <h2>Bio</h2>
-        <p>
-          I am a graduate student in San Francisco leveraging synthetic biology to build dynamic cell therapies. My research goal is to expand 
-          the realm of programmable immunology through cell and genome engineering to ultimately create and install new biological behavior for therapeutics and discovery.
-        </p>
-
-        <p>
-          I have been fortunate to work on several problems across biotechnology and human health. I helped
-          characterize IS110 recombinases for <a href="https://www.genengnews.com/topics/genome-editing/come-together-bridge-rnas-close-the-gap-to-genome-design/">bridge genome editing</a>, 
-          built a <a href="https://innovativegenomics.org/news/rapid-point-of-care-covid-diagnostic/">CRISPR based diagnostic device</a>
-          for SARS-CoV-2 detection, and organized a clincal-grade labratory for COVID-19 testing using the
-          <a href="https://www.ksby.com/news/local-news/cal-polys-polystick-to-detect-covid-19-will-be-mass-produced">PolyStick</a>.
-        </p>
-
-        <p>
-          Aside from lab work, I enjoy biological design, biotech enterprise, interior design, and negronis. 
-        </p>
-      </section>
-
-      <section>
-        <h2>Education</h2>
-
-        <div class="entry">
-          <strong>UC Berkeley & UCSF</strong> | San Francisco, California<br />
-          Ph.D. Bioengineering | 2023 – 2028
-        </div>
-        <br>
-
-        <div class="entry">
-          <strong>University of Pennsylvania</strong> | Philadelphia, Pennsylvania<br />
-          M.S. Computer Science & Information Technology | 2021 – 2023
-        </div>
-        <br>
-
-        <div class="entry">
-          <strong>Cal Poly, San Luis Obisp</strong> | San Luis Obispo, California<br />
-          B.S. Biological Sciences | 2017 – 2020
-        </div>
-      </section>
-
-      <section>
-        <h2>Recent Experience</h2>
-
-        <div class="entry">
-          UCSF, Graduate Student Researcher | 2023 – 2028
-        </div>
-        <div class="entry">
-          Arc Institute, Research Associate | 2022 – 2023
-        </div>
-        <div class="entry">
-          UC Berkeley, Research Associate | 2021 – 2022
-        </div>
-        <div class="entry">
-          Cal Poly, San Luis Obispo, Researcher | 2017 – 2021
-        </div>
-        <div class="entry">
-          New York University, Summer Researcher | 2019
-        </div>
-
-      </section>
-    </section>
   </main>
-
 </body>
 </html>
