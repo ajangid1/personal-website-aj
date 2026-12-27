@@ -1,0 +1,125 @@
+/* Blood Cancer Landscape — page styles
+   Scoped to .bcl-page so it will not collide with your site's existing CSS.
+   Fonts: Newsreader + JetBrains Mono (loaded in the HTML head). */
+
+.bcl-page{
+  --bg:#fbfaf7;--ink:#171614;--ink2:#56534c;--ink3:#8b877e;--rule:#e3ded4;--card:#fff;
+  --sp:#b9a882;--binder:#7fa891;--binder2:#5f8d75;--hinge:#2f2e2b;
+  --memfill:#eeeae2;--memhead:#cfc8ba;--memtail:#bdb5a6;
+  --tm:#7b3a8c;--tm2:#a86ab6;--charge:#c29427;--costim:#7a9fd6;--cd3z:#2e4e9e;--cd3z2:#1f3a7d;
+  --lenti:#2f7fc4;--gamma:#c29427;--bb:#c7c2b8;--amp:#c84a3f;--ori:#2f7fc4;--prom:#7b3f9d;--mark:#c9538c;
+  --good:#5f8d75;--bad:#c84a3f;--warn:#c29427;--neut:#9c968b;
+  --accent:#c2410c;
+  --serif:'Newsreader',Georgia,serif;--mono:'JetBrains Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){.bcl-page{
+  --bg:#121211;--ink:#eae7e0;--ink2:#a9a49a;--ink3:#78746c;--rule:#2b2a27;--card:#1a1a18;
+  --sp:#a3946f;--binder:#7fa891;--binder2:#527a64;--hinge:#d8d4cc;
+  --memfill:#232320;--memhead:#3d3b36;--memtail:#4a4842;
+  --tm:#a259b6;--tm2:#c186d0;--charge:#d4a62f;--costim:#7a9fd6;--cd3z:#5878d4;--cd3z2:#8aa3e0;
+  --lenti:#3f92d6;--gamma:#d4a62f;--bb:#4a4740;--amp:#d4594d;--ori:#3f92d6;--prom:#9d5ac0;--mark:#d9699d;
+  --good:#6fa888;--bad:#d4594d;--warn:#d4a62f;--neut:#75706a;
+  --accent:#f28c4b;}}
+.bcl-page, .bcl-page *{box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){.bcl-page *,.bcl-page *::before,.bcl-page *::after{animation:none!important;transition:none!important}}
+.bcl-page {margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);
+  font-size:18px;line-height:1.66;-webkit-font-smoothing:antialiased}
+.bcl-page .wrap {max-width:1000px;margin:0 auto;padding:0 28px}
+.bcl-page .col {max-width:650px;margin:0 auto}
+.bcl-page p {margin:0 0 1.15em}
+.bcl-page strong {font-weight:600}
+.bcl-page sup {font-family:var(--mono);font-size:9px;color:var(--ink3);vertical-align:super;line-height:0}
+.bcl-page sup a {color:var(--ink3);text-decoration:none;border-bottom:1px solid var(--rule)}
+
+.bcl-page .masthead {padding:80px 0 46px}
+.bcl-page .kicker {font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);margin:0 0 18px}
+.bcl-page h1 {font-size:clamp(32px,5vw,50px);line-height:1.12;font-weight:500;letter-spacing:-.022em;margin:0 0 18px}
+.bcl-page .stand {font-size:20px;line-height:1.55;color:var(--ink2);font-weight:300;margin:0 0 24px}
+.bcl-page .byline {font-family:var(--mono);font-size:11px;color:var(--ink3);line-height:1.8;padding-top:18px;border-top:1px solid var(--rule)}
+.bcl-page .byline a {color:var(--ink2)}
+
+.bcl-page h2 {font-size:26px;font-weight:500;letter-spacing:-.015em;margin:0 0 12px}
+.bcl-page section {padding:52px 0;border-top:1px solid var(--rule)}
+.bcl-page .lede {font-size:19px;line-height:1.6;color:var(--ink2);font-weight:300}
+
+.bcl-page dl.terms {margin:26px 0 0}
+.bcl-page dl.terms>div {padding:14px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:168px 1fr;gap:20px}
+.bcl-page dl.terms>div:last-child {border-bottom:1px solid var(--rule)}
+.bcl-page dl.terms dt {font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.02em;padding-top:4px}
+.bcl-page dl.terms dd {margin:0;font-size:16.5px;line-height:1.55;color:var(--ink2)}
+.bcl-page dl.terms dd b {color:var(--ink);font-weight:500}
+@media(max-width:640px){.bcl-page dl.terms>div{grid-template-columns:1fr;gap:4px}}
+
+.bcl-page figure {margin:30px 0}
+.bcl-page .fig2 {display:flex;gap:26px;align-items:center;justify-content:center;flex-wrap:wrap}
+.bcl-page .vbox {text-align:center;flex-shrink:0}
+.bcl-page .vlab {font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--ink3);margin:6px 0 0;text-transform:uppercase}
+.bcl-page figcaption {font-family:var(--mono);font-size:11px;line-height:1.65;color:var(--ink3);max-width:600px;margin:14px auto 0;text-align:center}
+.bcl-page .chart {max-width:650px;margin:0 auto}
+
+.bcl-page .entry {padding:48px 0;border-top:1px solid var(--rule)}
+.bcl-page .ehead {display:flex;align-items:baseline;gap:13px;margin-bottom:3px}
+.bcl-page .num {font-family:var(--mono);font-size:11px;color:var(--ink3);letter-spacing:.1em}
+.bcl-page .gen {font-style:italic;color:var(--ink2);font-size:18px;font-weight:300;margin:0 0 3px}
+.bcl-page .meta {font-family:var(--mono);font-size:10.5px;color:var(--ink3);letter-spacing:.04em;margin:0 0 22px}
+.bcl-page .tags {display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 0}
+.bcl-page .tag {font-family:var(--mono);font-size:10px;padding:3px 8px;border:1px solid var(--rule);border-radius:3px;color:var(--ink2)}
+.bcl-page .tag.key {border-color:var(--ink3);color:var(--ink)}
+
+.bcl-page svg{display:block;overflow:visible}
+.bcl-page .lab {font-family:'JetBrains Mono',monospace;font-size:9.5px;fill:var(--ink)}
+.bcl-page .lab.s {font-size:8px;fill:var(--ink3)}
+.bcl-page .ldr {stroke:var(--ink3);stroke-width:.55;fill:none;opacity:.7}
+.bcl-page .ct {font-family:'JetBrains Mono',monospace;fill:var(--ink2);font-size:10.5px}
+.bcl-page .ct.v {fill:var(--ink);font-weight:500}
+.bcl-page .ct.h {fill:var(--ink3);font-size:9px;letter-spacing:.08em}
+
+.bcl-page h3 {letter-spacing:-.01em;line-height:1.3}
+.bcl-page .cav {border-left:2px solid var(--rule);padding:2px 0 2px 16px;margin:20px 0;font-size:15px;line-height:1.55;color:var(--ink3)}
+.bcl-page .cav b {color:var(--ink2);font-weight:500}
+.bcl-page .note {background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;font-size:15.5px;line-height:1.62;color:var(--ink2)}
+.bcl-page .note b {color:var(--ink)}
+.bcl-page .note p:last-child {margin:0}
+.bcl-page footer {padding:46px 0 100px;border-top:1px solid var(--rule)}
+.bcl-page ol.refs {font-family:var(--mono);font-size:11px;line-height:1.75;color:var(--ink3);padding-left:22px;margin:16px 0 0}
+.bcl-page ol.refs li {margin-bottom:7px}
+.bcl-page ol.refs a {color:var(--ink2)}
+@media(max-width:700px){.bcl-page{font-size:17px}}
+
+/* --- site nav: mirrors the header in the site's style.css --- */
+.bcl-nav{max-width:944px;width:calc(100% - 56px);margin:0 auto;padding:40px 0 20px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  border-bottom:.5px solid var(--rule)}
+.bcl-nav__brand{font-family:var(--serif);font-size:17px;font-weight:500;letter-spacing:-.01em;
+  color:var(--ink);text-decoration:none;transition:color .15s ease}
+.bcl-nav__links{font-family:var(--mono);font-size:11px;color:var(--ink3);display:flex;gap:8px;flex-wrap:wrap}
+.bcl-nav__links a{color:var(--ink3);text-decoration:none;transition:color .15s ease}
+.bcl-nav__links a[aria-current="page"]{color:var(--ink);border-bottom:.5px solid var(--ink)}
+.bcl-nav__brand:hover,.bcl-nav__links a:hover{color:var(--accent)}
+
+/* --- end-of-article links (all writing / contact), like the site's article footer --- */
+.bcl-page .bcl-endnav{margin-top:40px;padding-top:24px;border-top:1px solid var(--rule);
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;
+  font-family:var(--mono);font-size:12px}
+.bcl-page .bcl-endnav span{display:flex;gap:16px}
+.bcl-page .bcl-endnav a{color:var(--ink3);text-decoration:none;transition:color .15s ease}
+
+/* --- link hover: orange, same as the rest of the site --- */
+.bcl-page a:hover,
+.bcl-page sup a:hover,
+.bcl-page .byline a:hover,
+.bcl-page ol.refs a:hover,
+.bcl-page .bcl-endnav a:hover{color:var(--accent)}
+@media print{
+  .bcl-nav{display:none}
+  .bcl-page{background:#fff;font-size:11pt}
+  .bcl-page section{break-inside:auto}
+  .bcl-page figure{break-inside:avoid}
+  .bcl-page h2{break-after:avoid}
+}
+
+/* --- justified body text; mono labels, metadata and centered figure labels stay as-is --- */
+.bcl-page p:not(.vlab):not(.kicker):not(.meta):not(.gen):not(.byline),
+.bcl-page dl.terms dd,
+.bcl-page ol.refs li{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+@media(max-width:700px){.bcl-page ol.refs li{text-align:left}} /* long mono citations gap badly when justified on phones */

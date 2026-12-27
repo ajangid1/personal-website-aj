@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Adi Jangid</title>
+  <meta name="description" content="Get in touch with Adi Jangid." />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fafaf7'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='22' font-weight='500' fill='%232c2c2a'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+
+    <header class="nav">
+      <a href="index.html" class="nav__brand">Adi</a>
+      <nav class="nav__links">
+        <a href="index.html">home</a><span class="nav__sep">·</span>
+        <a href="resume.html">resume</a><span class="nav__sep">·</span>
+        <a href="writing.html">writing</a>
+      </nav>
+    </header>
+
+    <header class="page-header">
+      <h1 class="page-header__title">Say hello.</h1>
+      <p class="page-header__intro">
+        Drop me a note — I read everything.
+      </p>
+    </header>
+
+    <form
+      id="contact-form"
+      class="contact-form"
+      action="https://api.web3forms.com/submit"
+      method="POST"
+      novalidate
+    >
+      <input type="hidden" name="access_key" value="965a6d32-366c-46ce-aba8-8e567913531e" />
+      <input type="hidden" name="subject" id="form-subject" value="New message from your website" />
+      <input type="hidden" name="from_name" value="Adi's Website" />
+      <!-- spam honeypot: Web3Forms rejects submissions where this is checked -->
+      <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            autocomplete="name"
+          />
+          <span class="form-field__error" id="name-error">Please enter your name.</span>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+          />
+          <span class="form-field__error" id="email-error">Please enter a valid email address.</span>
+        </div>
+      </div>
+
+      <div class="form-field">
+        <label for="topic">Topic</label>
+        <input
+          type="text"
+          id="topic"
+          name="topic"
+          placeholder="What's on your mind?"
+        />
+        <span class="form-field__error" id="topic-error">Please enter a topic.</span>
+      </div>
+
+      <div class="form-field">
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Your message..."
+        ></textarea>
+        <span class="form-field__error" id="message-error">Please write a message.</span>
+      </div>
+
+      <div class="form-submit">
+        <button type="submit" class="btn-send">Send note</button>
+        <span class="form-status" id="form-status"></span>
+      </div>
+    </form>
+
+    <p class="form-success-msg" id="success-msg">
+      Thanks — I'll get back to you soon.
+    </p>
+
+    <footer class="footer">
+      <a href="contact.html" aria-current="page">contact</a>
+      <a href="https://x.com/Adi_R_Jangid" rel="me">x</a>
+      <a href="https://www.linkedin.com/in/adijangid/" rel="me">linkedin</a>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('form-status');
+      var successMsg = document.getElementById('success-msg');
+
+      var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      function fieldEl(id) { return document.getElementById(id); }
+      function errEl(id)   { return document.getElementById(id + '-error'); }
+
+      function validate() {
+        var ok = true;
+
+        var name = fieldEl('name');
+        if (!name.value.trim()) {
+          name.classList.add('invalid');
+          errEl('name').classList.add('visible');
+          ok = false;
+        } else {
+          name.classList.remove('invalid');
+          errEl('name').classList.remove('visible');
+        }
+
+        var email = fieldEl('email');
+        if (!EMAIL_RE.test(email.value.trim())) {
+          email.classList.add('invalid');
+          errEl('email').classList.add('visible');
+          ok = false;
+        } else {
+          email.classList.remove('invalid');
+          errEl('email').classList.remove('visible');
+        }
+
+        var topic = fieldEl('topic');
+        if (!topic.value.trim()) {
+          topic.classList.add('invalid');
+          errEl('topic').classList.add('visible');
+          ok = false;
+        } else {
+          topic.classList.remove('invalid');
+          errEl('topic').classList.remove('visible');
+        }
+
+        var message = fieldEl('message');
+        if (!message.value.trim()) {
+          message.classList.add('invalid');
+          errEl('message').classList.add('visible');
+          ok = false;
+        } else {
+          message.classList.remove('invalid');
+          errEl('message').classList.remove('visible');
+        }
+
+        return ok;
+      }
+
+      ['name', 'email', 'topic', 'message'].forEach(function (id) {
+        fieldEl(id).addEventListener('input', function () {
+          if (id === 'email') {
+            if (EMAIL_RE.test(this.value.trim())) {
+              this.classList.remove('invalid');
+              errEl(id).classList.remove('visible');
+            }
+          } else {
+            if (this.value.trim()) {
+              this.classList.remove('invalid');
+              errEl(id).classList.remove('visible');
+            }
+          }
+        });
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        if (!validate()) return;
+
+        var btn = form.querySelector('.btn-send');
+        btn.disabled = true;
+        status.textContent = 'Sending…';
+        status.className = 'form-status';
+
+        var topic = fieldEl('topic').value.trim();
+        document.getElementById('form-subject').value = topic ? 'Website note: ' + topic : 'New message from your website';
+
+        var data = new FormData(form);
+
+        fetch(form.action, {
+          method: 'POST',
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        })
+        .then(function (res) {
+          if (res.ok) {
+            form.style.display = 'none';
+            successMsg.style.display = 'block';
+          } else {
+            return res.json().then(function (json) {
+              throw new Error(json.errors ? json.errors.map(function (e) { return e.message; }).join(', ') : 'Something went wrong.');
+            });
+          }
+        })
+        .catch(function (err) {
+          status.textContent = err.message || 'Something went wrong — try again.';
+          status.className = 'form-status error';
+          btn.disabled = false;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
